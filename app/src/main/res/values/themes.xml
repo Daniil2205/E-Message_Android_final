@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.EMessage" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/bar_light</item>
+        <item name="android:navigationBarColor">@color/bar_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/bar_light</item>
+    </style>
+</resources>
